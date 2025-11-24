@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Правила ДСК MuskDimchik - Исправленная Версия</title>
+    
+    <style>
+        /* ======================== 
+           АНИМАЦИИ
+           ======================== */
+
+        @keyframes slideInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInScale {
+            from { opacity: 0; transform: scale(0.95); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        /* ======================== 
+           СТИЛИЗАЦИЯ ФОНА И ТЕКСТА 
+           ======================== */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #e0e6f0; 
+            color: #333333; 
+            padding: 0; 
+            margin: 0;
+            line-height: 1.6;
+            overflow-x: hidden; 
+        }
+
+        h1 {
+            display: none; 
+        }
+        
+        .welcome-block {
+            height: 100vh; 
+            display: flex; 
+            flex-direction: column;
+            justify-content: center; 
+            align-items: center; 
+            text-align: center;
+            
+            background-color: #ffffff; 
+            color: #4a5d8b; 
+            padding: 50px;
+            margin: 0;
+            animation: slideInUp 0.8s ease-out forwards; 
+            
+            position: relative; 
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(114, 137, 218, 0.1) 0%, rgba(114, 137, 218, 0) 60%),
+                radial-gradient(circle at 90% 80%, rgba(240, 71, 71, 0.1) 0%, rgba(240, 71, 71, 0) 70%);
+            background-attachment: scroll; 
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08); 
+            border-bottom-left-radius: 25px; 
+            border-bottom-right-radius: 25px;
+        }
+        
+        .welcome-block h2 {
+            color: #7289da;
+            font-size: 2.5em; 
+            margin-bottom: 15px;
+        }
+        
+        .welcome-block p {
+            font-size: 1.3em;
+            max-width: 600px;
+        }
+
+        .rules-section {
+            padding: 50px 20px; 
+            margin: auto;
+            max-width: 800px;
+            background-color: transparent; 
+            box-shadow: none; 
+            margin-top: 30px; 
+        }
+        
+        /* ======================== 
+           СТИЛИЗАЦИЯ ПРАВИЛ
+           ======================== */
+        .rule {
+            background-color: #ffffff; 
+            border-radius: 18px; 
+            padding: 18px;
+            margin-bottom: 18px; 
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1); 
+            border-left: 6px solid #7289da; 
+            
+            opacity: 0; 
+            transform: scale(0.98); 
+            transition: transform 0.2s, box-shadow 0.2s; 
+        }
+
+        .rule.fade-in {
+            animation: fadeInScale 0.7s ease-out forwards; 
+        }
+        
+        .rule:hover {
+            transform: translateY(-3px) scale(1.005); 
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15); 
+        }
+        
+        .punishment {
+            display: block; 
+            margin-top: 10px; 
+            padding-left: 25px; 
+            border-top: 1px solid #e0e0e0; 
+            padding-top: 10px;
+            font-size: 0.95em; 
+            color: #555555;
+        }
+
+        .rule-number {
+            font-weight: 900; 
+            color: #7289da; 
+            margin-right: 15px; 
+            font-size: 1.15em; 
+        }
+
+        .penalty {
+            font-weight: bold;
+            color: #ffffff; 
+            background-color: #f04747; 
+            padding: 4px 10px; 
+            border-radius: 8px; 
+            white-space: nowrap; 
+            display: inline-block; 
+            margin-left: 5px; 
+        }
+        
+        .joke {
+            font-style: italic;
+            color: #888888; 
+            margin-top: 8px; 
+            display: block;
+            font-size: 0.9em;
+        }
+
+        /* ======================== 
+           СТИЛИЗАЦИЯ ФУТЕРА (ПОДВАЛА)
+           ======================== */
+        .site-footer {
+            background-color: #36393f; /* Цвет, похожий на Discord */
+            color: #cccccc; 
+            padding: 30px 20px;
+            margin-top: 50px; /* Отделяем от последнего правила */
+            text-align: center;
+            border-top: 3px solid #7289da;
+        }
+
+        .site-footer p {
+            margin: 5px 0;
+            font-size: 0.9em;
+        }
+
+        .site-footer a {
+            color: #7289da;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .site-footer a:hover {
+            color: #99aab5;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="welcome-block">
+        <h2>👋 Правила дискорд канала MuskDimchik</h2>
+        <p>
+            Мы рады видеть тебя в нашем сообществе! Чтобы обеспечить приятную атмосферу для всех, ознакомься с простыми правилами ниже. 
+            <br><strong>Прокрути страницу вниз, чтобы увидеть полный список.</strong>
+        </p>
+    </div>
+    
+    <div class="rules-section">
+        
+        <div class="rule">
+            <span class="rule-number">1.1.</span>
+            Не отправлять ненужные ссылки, рекламу или сайты, которые не относятся к нашему каналу.
+            <span class="joke">Кто хочет рекламы — пусть смотрит телевизор!</span>
+            
+            <span class="punishment">
+                <strong>Наказание:</strong> <span class="penalty">мьют на 20 минут</span>.
+            </span>
+        </div>
+        
+        <div class="rule">
+            <span class="rule-number">1.2.</span>
+            Не кидать спам, фишинговые ссылки или приглашения в другие чаты (например, Discord).
+            <span class="joke">Помните, “бесплатный сыр только в мышеловке”.</span>
+            
+            <span class="punishment">
+                <strong>Наказание:</strong> Отличное общение с <span class="penalty">баном на 15 минут</span>. Скам-сайт? - <span class="penalty">Варн</span>.
+            </span>
+        </div>
+        
+        <div class="rule">
+            <span class="rule-number">1.3.</span>
+            Не использовать мат, не обзывать, не говорить неприятные слова. Давайте уважать друг друга.
+            <span class="joke">Мат разрешен в мирном контексте, но если вы решили устроить чемпионат по ругани — добро пожаловать на мьют.</span>
+            
+            <span class="punishment">
+                <strong>Наказание:</strong> <span class="penalty">мьют на 30 минут</span>.
+            </span>
+        </div>
+
+        <div class="rule">
+            <span class="rule-number">1.4.</span>
+            Не писать одно и то же сообщение много раз, не отправлять кучу одинаковых символов или бессмысленный текст.
+            <span class="joke">Спамеры получают специальный приз: золотую медаль за настойчивость!</span>
+            
+            <span class="punishment">
+                <strong>Наказание:</strong> <span class="penalty">мьют на 120 минут</span>.
+            </span>
+        </div>
+
+        <div class="rule">
+            <span class="rule-number">1.5.</span>
+            Не писать сообщения только большими буквами (КАПС ЛОКОМ).
+            <span class="joke">Это выглядит как крик, а тут нет ни вокального жюри, ни микрофона.</span>
+            
+            <span class="punishment">
+                <strong>Наказание:</strong> <span class="penalty">мьют на 20 минут</span>.
+            </span>
+        </div>
+        
+        <div class="rule">
+            <span class="rule-number">1.6.</span>
+            Не отправлять очень много смайликов, стикеров или картинок подряд.
+            <span class="joke">Мы любим эмоции, но если ваш чат превращается в смайл-цирк, получаете смешной нос клоуна.</span>
+            
+            <span class="punishment">
+                <strong>Наказание:</strong> <span class="penalty">мьют на 15 минут</span>.
+            </span>
+        </div>
+        
+        <div class="rule">	
+            <span class="rule-number">1.7.</span>
+            Не отмечать (@) других слишком часто без причины.
+            <span class="joke">Тут не школа, за ответы не дёргаем.</span>
+            
+            <span class="punishment">
+                <strong>Наказание:</strong> <span class="penalty">Мьют на 15 минут</span>.
+            </span>
+        </div>
+        
+        <div class="rule">
+            <span class="rule-number">1.8.</span>
+            Не использовать непонятные символы и буквы, превращая текст в заклинание тёмных сил (“Залго”).
+            <span class="joke">За попытку призвать демона — святая вода!</span>
+            
+            <span class="punishment">
+                <strong>Наказание:</strong> <span class="penalty">Варн</span>.
+            </span>
+        </div>
+        
+    </div>
+
+    <footer class="site-footer">
+        <h3>Контакты для связи и вопросов</h3>
+        <p>Если у вас возникли вопросы по правилам или предложения, вы можете связаться с администрацией:</p>
+        
+        <p><strong>Discord:</strong> <a href="#">dimonn337</a></p>
+        <p><strong>Email:</strong> <a href="mailto:example@example.com">dimor788@gmail.com</a></p>
+        <p>&copy; 2025 Дискорд-сообщество MuskDimchik. Все права соблюдены.</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const rules = document.querySelectorAll('.rule'); 
+
+            const observerOptions = {
+                root: null, 
+                rootMargin: '0px', 
+                threshold: 0.1 
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('fade-in'); 
+                        observer.unobserve(entry.target); 
+                    }
+                });
+            }, observerOptions);
+
+            rules.forEach(rule => {
+                observer.observe(rule);
+            });
+        });
+    </script>
+</body>
+</html>
